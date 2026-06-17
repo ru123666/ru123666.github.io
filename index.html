@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="自然風格個人電子名片，支援繁體中文與英文切換、深淺色主題。"
+    />
+    <title>林悠然 | 個人電子名片</title>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header" aria-label="主要導覽">
+        <a class="brand" href="#home" aria-label="回到首頁">
+          <span class="brand-mark">LY</span>
+          <span data-i18n="brandName">林悠然</span>
+        </a>
+
+        <nav class="nav-links" aria-label="頁面區塊">
+          <a href="#about" data-i18n="navAbout">關於我</a>
+          <a href="#plants" data-i18n="navPlants">植物筆記</a>
+          <a href="#milestones" data-i18n="navMilestones">事蹟</a>
+          <a href="#contact" data-i18n="navContact">聯絡</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+            <span class="sun-icon" aria-hidden="true"></span>
+          </button>
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+            EN
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section-reveal" id="home">
+          <div class="hero-bg" aria-hidden="true">
+            <div class="leaf leaf-one"></div>
+            <div class="leaf leaf-two"></div>
+            <div class="leaf leaf-three"></div>
+            <div class="botanical-line botanical-line-one"></div>
+            <div class="botanical-line botanical-line-two"></div>
+            <div class="pollen pollen-one"></div>
+            <div class="pollen pollen-two"></div>
+            <div class="pollen pollen-three"></div>
+          </div>
+
+          <div class="hero-content">
+            <p class="eyebrow" data-i18n="heroEyebrow">自然系產品設計師 / 前端學習者</p>
+            <h1 data-i18n="heroName">林悠然</h1>
+            <p class="hero-title" data-i18n="heroTitle">把溫柔的觀察，做成好用的數位體驗。</p>
+            <p class="hero-copy" data-i18n="heroCopy">
+              喜歡山林、攝影、手沖咖啡與乾淨的介面。擅長把複雜資訊整理成清楚、有節奏、讓人安心使用的作品。
+            </p>
+
+            <div class="hero-tags" aria-label="興趣">
+              <span data-i18n="tagHiking">登山</span>
+              <span data-i18n="tagHerbs">香草研究</span>
+              <span data-i18n="tagUi">UI 設計</span>
+              <span data-i18n="tagPlants">藥用植物</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="primary-button" href="#contact" data-i18n="ctaContact">與我聯絡</a>
+              <a class="secondary-button" href="#milestones" data-i18n="ctaStory">查看事蹟</a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="個人摘要">
+            <div class="portrait" aria-hidden="true">
+              <div class="plant-emblem">
+                <i></i>
+                <i></i>
+                <i></i>
+                <span>LY</span>
+              </div>
+            </div>
+            <dl>
+              <div>
+                <dt data-i18n="summaryLocation">所在地</dt>
+                <dd data-i18n="summaryLocationValue">台北 / 遠端協作</dd>
+              </div>
+              <div>
+                <dt data-i18n="summaryFocus">專注領域</dt>
+                <dd data-i18n="summaryFocusValue">設計系統、前端互動、內容策略</dd>
+              </div>
+              <div>
+                <dt data-i18n="summaryAvailable">狀態</dt>
+                <dd data-i18n="summaryAvailableValue">開放接案與合作</dd>
+              </div>
+            </dl>
+          </aside>
+        </section>
+
+        <section class="about section-reveal" id="about">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+            <h2 data-i18n="aboutTitle">在自然裡充電，在介面裡整理世界。</h2>
+          </div>
+          <div class="about-grid">
+            <article>
+              <h3 data-i18n="aboutCardOneTitle">我的做事方式</h3>
+              <p data-i18n="aboutCardOneCopy">
+                我相信好的作品來自耐心觀察。從使用者訪談、資訊架構到互動細節，我習慣先找出真正的問題，再用簡潔的設計回應。
+              </p>
+            </article>
+            <article>
+              <h3 data-i18n="aboutCardTwoTitle">目前正在學</h3>
+              <p data-i18n="aboutCardTwoCopy">
+                深入練習原生 JavaScript、無障礙設計與動態敘事，希望讓網頁不只是漂亮，也更快、更清楚、更貼近人。
+              </p>
+            </article>
+            <article>
+              <h3 data-i18n="aboutCardThreeTitle">我喜歡的節奏</h3>
+              <p data-i18n="aboutCardThreeCopy">
+                清晨散步、午後整理筆記、晚上做原型。工作時重視透明溝通，也喜歡把進度整理成容易追蹤的文件。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="plants section-reveal" id="plants">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="plantsEyebrow">植物筆記</p>
+            <h2 data-i18n="plantsTitle">把香草、藥用植物與生活感整理成靈感資料庫。</h2>
+          </div>
+          <div class="plant-grid">
+            <article class="plant-card">
+              <div class="plant-visual mint" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <p class="plant-type" data-i18n="plantOneType">香草</p>
+              <h3 data-i18n="plantOneTitle">薄荷</h3>
+              <p data-i18n="plantOneCopy">
+                清涼、明亮，常被用在茶飲、香氛與工作時的提神儀式，也象徵乾淨俐落的介面節奏。
+              </p>
+            </article>
+            <article class="plant-card">
+              <div class="plant-visual lavender" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <p class="plant-type" data-i18n="plantTwoType">舒緩植物</p>
+              <h3 data-i18n="plantTwoTitle">薰衣草</h3>
+              <p data-i18n="plantTwoCopy">
+                柔和、安定，適合轉化成網站裡的呼吸感、留白與溫柔的動態節奏。
+              </p>
+            </article>
+            <article class="plant-card">
+              <div class="plant-visual rosemary" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <p class="plant-type" data-i18n="plantThreeType">芳香植物</p>
+              <h3 data-i18n="plantThreeTitle">迷迭香</h3>
+              <p data-i18n="plantThreeCopy">
+                乾燥木質香與細長葉形，提醒我在資訊設計裡保留清晰方向與可追蹤的線索。
+              </p>
+            </article>
+            <article class="plant-card">
+              <div class="plant-visual chamomile" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <p class="plant-type" data-i18n="plantFourType">藥用植物</p>
+              <h3 data-i18n="plantFourTitle">洋甘菊</h3>
+              <p data-i18n="plantFourCopy">
+                溫暖、輕盈，常出現在睡前茶與照護場景，適合延伸成親切的內容語氣。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="milestones section-reveal" id="milestones">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="milestonesEyebrow">事蹟</p>
+            <h2 data-i18n="milestonesTitle">幾段值得留下的里程碑。</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <span>2026</span>
+              <h3 data-i18n="mileOneTitle">打造永續生活品牌形象網站</h3>
+              <p data-i18n="mileOneCopy">
+                以自然材質、低彩度視覺與快速載入體驗，協助品牌把理念轉化成可閱讀、可行動的線上故事。
+              </p>
+            </article>
+            <article class="timeline-item">
+              <span>2025</span>
+              <h3 data-i18n="mileTwoTitle">完成 30 天介面練習計畫</h3>
+              <p data-i18n="mileTwoCopy">
+                每天設計一個小型互動元件，累積表單、儀表板、資料卡片與微動畫作品集。
+              </p>
+            </article>
+            <article class="timeline-item">
+              <span>2024</span>
+              <h3 data-i18n="mileThreeTitle">共同策劃山林攝影小誌</h3>
+              <p data-i18n="mileThreeCopy">
+                和朋友整理健行路線、照片與地方故事，出版一本以慢旅行為主題的電子刊物。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="skills section-reveal" aria-label="能力與服務">
+          <div class="stats">
+            <div>
+              <strong>18+</strong>
+              <span data-i18n="statProjects">完成專案</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span data-i18n="statYears">年設計經驗</span>
+            </div>
+            <div>
+              <strong>96%</strong>
+              <span data-i18n="statSatisfaction">合作滿意度</span>
+            </div>
+          </div>
+          <div class="service-list">
+            <h2 data-i18n="servicesTitle">可以協助你的事</h2>
+            <ul>
+              <li data-i18n="serviceOne">個人品牌與電子名片頁設計</li>
+              <li data-i18n="serviceTwo">網站資訊架構與使用者流程整理</li>
+              <li data-i18n="serviceThree">前端互動原型與微動畫製作</li>
+              <li data-i18n="serviceFour">自然、生活風格影像內容企劃</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="contact section-reveal" id="contact">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+            <h2 data-i18n="contactTitle">一起把下一個想法種下來。</h2>
+          </div>
+          <div class="contact-grid">
+            <a href="mailto:hello@linyuran.example" class="contact-link">
+              <span>Email</span>
+              hello@linyuran.example
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="contact-link">
+              <span>LinkedIn</span>
+              linkedin.com/in/linyuran
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" class="contact-link">
+              <span>Instagram</span>
+              @forest.yuran
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer" class="contact-link">
+              <span>GitHub</span>
+              github.com/lin-yuran
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p data-i18n="footerText">© 2026 林悠然。以自然為靈感製作的個人電子名片。</p>
+      </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
